@@ -1,0 +1,181 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.nitro
+.tanstack
+.wrangler
+.output
+.vinxi
+__unconfig*
+todos.json
+
+/src/generated/prisma
+
+
+# ==========================================
+# Environment files and secrets
+# ==========================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# ==========================================
+# IDEs and editors
+# ==========================================
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+.fleet/
+**/.fleet/
+.cursor/
+**/.cursor/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*.swn
+*.un~
+*~
+\#*\#
+.vs/
+**/.vs/
+.project
+.classpath
+.settings/
+nbproject/private/
+
+# ==========================================
+# AI coding agents
+# ==========================================
+.claude/
+**/.claude/
+.copilot/
+**/.copilot/
+.windsurf/
+**/.windsurf/
+.trae/
+**/.trae/
+.continue/
+**/.continue/
+.gemini/
+**/.gemini/
+.aider*
+**/.aider*
+
+# Local agent instructions
+AGENTS.local.md
+**/AGENTS.local.md
+CLAUDE.local.md
+**/CLAUDE.local.md
+GEMINI.local.md
+**/GEMINI.local.md
+
+# Agent memory and context
+.agent/
+**/.agent/
+.agents/
+**/.agents/
+.agent-memory/
+**/.agent-memory/
+.agent-cache/
+**/.agent-cache/
+.agent-context/
+**/.agent-context/
+
+# Agent logs and temporary files
+.agent-logs/
+**/.agent-logs/
+.agent-sessions/
+**/.agent-sessions/
+.agent-history/
+**/.agent-history/
+.agent-tmp/
+**/.agent-tmp/
+.agent-workspace/
+**/.agent-workspace/
+.agent-output/
+**/.agent-output/
+.agent-tasks/
+**/.agent-tasks/
+*.agent.log
+*.session.json
+
+# MCP local configuration
+.mcp.local.json
+**/.mcp.local.json
+mcp.local.json
+**/mcp.local.json
+
+# ==========================================
+# Node.js
+# ==========================================
+node_modules/
+**/node_modules/
+
+# ==========================================
+# TanStack Start
+# ==========================================
+.output/
+**/.output/
+
+# TanStack generated files
+.tanstack/
+**/.tanstack/
+
+# ==========================================
+# Vite
+# ==========================================
+.vite/
+**/.vite/
+
+# ==========================================
+# Build artifacts
+# ==========================================
+dist/
+**/dist/
+build/
+**/build/
+
+# ==========================================
+# TypeScript
+# ==========================================
+*.tsbuildinfo
+
+# ==========================================
+# Testing and coverage
+# ==========================================
+coverage/
+**/coverage/
+
+# ==========================================
+# Package manager caches
+# ==========================================
+.npm/
+**/.npm/
+.pnpm-store/
+**/.pnpm-store/
+.yarn/cache/
+**/.yarn/cache/
+
+# ==========================================
+# Temporary files and logs
+# ==========================================
+*.tmp
+*.temp
+*.log
+
+# ==========================================
+# OS-generated files
+# ==========================================
+.DS_Store
+**/.DS_Store
+Thumbs.db
+desktop.ini
+
