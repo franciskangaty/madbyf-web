@@ -1,0 +1,4 @@
+package.json
+.github/**
+agent/central.md
+AGENTS.md
